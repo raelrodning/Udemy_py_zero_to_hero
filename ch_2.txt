@@ -1,0 +1,13 @@
+TIPS
+ - use gear to speed up or slow down videos
+ - turn on captions
+ - use app
+ - use QA forums
+
+HELP
+- dbl check course notebooks
+- quick google or stackoverflow
+- shearch QA forums
+- check FAQ
+- New questions in QA forums
+
