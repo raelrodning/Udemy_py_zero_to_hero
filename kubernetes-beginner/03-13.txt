@@ -1,0 +1,13 @@
+A NOTE ON DOCKER DEPRECATION
+
+Setting up Kubernetes
+    HW                  Cloud
+    DOCKER desktop      Google cloud platform GKE
+    minikube            AWS EKS
+    kubeadm             MS AZURE AKS
+
+KODEKLOUD PLAYGROUNDS
+
+minikube requires hypervisor
+kubectl installed
+minikube installed

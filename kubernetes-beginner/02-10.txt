@@ -1,0 +1,34 @@
+ARCHITECTURE
+
+Nodes - is a physical or virtual machine on which kubernetes is installed (a/ka Minion)
+If the node fails the application goes down.  
+
+Cluster is a group of nodes together, this shares load and prvents application failuer
+
+Master - is another node with kubes on it and configured as a master, watches nodes and is 
+responsible for orch on worker nodes
+
+Installing kubernetes installs the following componenets
+    - API server - acts as front end, CLI talks to this to talk to cluster
+    - etcd - distributed key value store and stores all data to manager cluster; repsonbilbe for implementing locks to prevent conflicts between masters
+    - Kubelet - agent that runs on each node in the cluster
+    - Container runtime - used to run containers
+    - Controller, the brain and make decions to bring up new containsers
+    - Schedulerm dist work across nodes and looks for new containers and assigned to nodes
+
+Moaster vs Worker Nodes and the componenets for each
+
+    Worker nodw
+        contaners are hosted - erquires container runtime
+        kubelet
+    master
+        kube-apiserver
+        etcd
+        Controller
+        scheduler
+
+    kubectl - used to deploy and manage applications on a cluster, get info about
+        kubectl run <applicatoin-name>
+        kubectl cluster-info get info about the cluster
+        kubectl get nodes - get info about the nodes in the cluster
+

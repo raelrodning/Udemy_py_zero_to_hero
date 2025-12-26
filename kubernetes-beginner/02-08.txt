@@ -1,0 +1,27 @@
+Need for Containers
+
+WHY YOU NEED DOCKER
+
+Needed to set up web server, database, mesasging, orchestration
+
+Had issues with underlying OS compatability
+Had to check compability between services and libraries
+Matrix from hell where checking libararies, dpenedincies, OS and HW infra
+Onbaording dev teams and maintaining OS
+
+With DOCKER could run each componenet with required
+libararies and dpenedincies in own container, write the dockerfile
+
+Containers are completely isolated environment, with separate process, network, mounts 
+Those use docker as interface between teh OS Kernal
+
+OS is made up of software and the OS Kernel
+
+Docker containers share the Kernel
+Docker can run container based on any distro as long as the OS kernel is shared across OS
+
+Can't run windows on OS Kernal
+
+INstall docker on win...win runs a linux container ona linux vm on windows
+
+VMS have OS, libs and apps docker containers has app and libs, shares OS with other containers

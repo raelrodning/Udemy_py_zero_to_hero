@@ -1,0 +1,13 @@
+Container Orchestrations
+
+Use Docker Swarm, Kubernetes, MESOS
+
+Kubes is difficult to set up but supported on public cloud providers
+
+_ improvies availiabity
+user traffic is load balanced
+can deploy more containers at service level
+can scale nodes yup or down as needed 
+
+using declarative files
+

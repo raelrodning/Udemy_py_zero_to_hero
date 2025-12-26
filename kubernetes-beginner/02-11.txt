@@ -1,0 +1,45 @@
+DOCKER vs CONTAINER D
+
+crictl
+
+nerdctl
+
+kubernetes was built to ochestrate docker in the beginnning
+    has over time added cri (container runtime interface) allowas any container
+    provider adhers to open container initiatve (OCI) imagespec and runtimespec
+
+    added dockershim since docker didn't adhere to OCI. Removed support
+    for dockershim in V1.24 kube all images built prior to decom workwith continerd
+
+containerd - a separate project and can be installed separately
+    ctr is only for container d debugging not very user friendly and supports limited features
+
+    ctr images pull docker.io/libary/redis:alping
+    ctr run docker.io
+
+nerdctl - similar to docker and suports most docker options 
+    support docker composes
+    supports newest features in containerd
+        encryped contaer images
+        lazy pulling
+        p2p image distro
+        image signing and verifying
+
+crictl - provide a CLI for CRI compatable container run. times
+    installed separately
+    used to inspect and debug container runtimes
+        not to create containers ideally
+    works across different runtimes
+
+    crictl piull busybox
+    crictl images
+    crictl ps -a
+    crictl exec -i -t imagekey ls
+    crictl logs <imagelog id>
+    crictl pods
+
+            ctr         nerdctl             crictl
+Purpose     debugging   General Purpose     debugging
+Community   containerd  containerd          kubernetes
+works with  containerd  containerd          all cri-compable runtimes
+
